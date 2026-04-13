@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">photoSync</string>
+    <string name="sync_title">FTP 相册同步</string>
+    <string name="label_host">服务器地址</string>
+    <string name="label_port">端口</string>
+    <string name="label_username">用户名</string>
+    <string name="label_password">密码</string>
+    <string name="label_remote_path">远程目录（可选）</string>
+    <string name="label_passive">被动模式（PASV）</string>
+    <string name="action_save">保存设置</string>
+    <string name="action_pick_by_time">点选一项并设定范围</string>
+    <string name="dialog_sync_scope_title">同步范围</string>
+    <string name="dialog_sync_scope_body">以该项的拍摄时间（若无则使用文件修改时间）为参考。</string>
+    <string name="option_sync_only_this">仅同步此项</string>
+    <string name="option_sync_since_this_time">同步此项及之后拍摄的全部</string>
+    <string name="snackbar_need_media_permission">需要读取照片与视频权限，才能列出「之后拍摄的全部」媒体</string>
+    <string name="action_pick_media">选择照片或视频</string>
+    <string name="action_clear_selection">清空选择</string>
+    <string name="selection_count">已选择 %1$d 项</string>
+    <string name="error_no_selection">请先点击「选择照片或视频」添加要上传的文件</string>
+    <string name="action_sync">同步</string>
+    <string name="action_sync_all">同步全部图片与视频</string>
+    <string name="snackbar_saved">设置已保存</string>
+    <string name="sync_progress_format">进度 %1$d / %2$d：%3$s</string>
+    <string name="sync_done_format">完成。新上传 %1$d，跳过（已同步）%2$d，失败 %3$d</string>
+    <string name="sync_error_prefix">错误：</string>
+</resources>
